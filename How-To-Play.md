@@ -1,0 +1,2 @@
+# Objective and Info
+The objective is to collect all of the chests while avoiding death by zombies. Eventually, you may collect all the chests and get to the next level which is a larger maze that is of higher difficulty. You can use your mouse to rotate the player around and the keyboard to move the player. Collect guns, which swap out with your current. Not all guns deal equal damage or have an equal firing rate. So be careful as to what you grab.
