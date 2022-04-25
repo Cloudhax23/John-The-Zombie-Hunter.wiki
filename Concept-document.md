@@ -1,21 +1,21 @@
 # CONTENTS
-[1. Game Overview](https://github.com/rsk8262/GroupGame/wiki/Concept-Document#1-game-overview)
+[1. Game Overview](https://github.com/Cloudhax23/John-The-Zombie-Hunter/wiki/Concept-Document#1-game-overview)
 
-* [i. High Concept](https://github.com/rsk8262/GroupGame/wiki/Concept-Document/#11-high-concept)
+* [i. High Concept](https://github.com/Cloudhax23/John-The-Zombie-Hunter/wiki/Concept-Document/#11-high-concept)
 
-[2. Game Features](https://github.com/rsk8262/GroupGame/wiki/Concept-Document#2-game-features)
+[2. Game Features](https://github.com/Cloudhax23/John-The-Zombie-Hunter/wiki/Concept-Document#2-game-features)
     
-* [i. Unique Selling Points](https://github.com/rsk8262/GroupGame/wiki/Concept-Document/#21-unique-selling-points)
-* [ii. Other Features](https://github.com/rsk8262/GroupGame/wiki/Concept-Document/#22-other-features)
+* [i. Unique Selling Points](https://github.com/Cloudhax23/John-The-Zombie-Hunter/wiki/Concept-Document/#21-unique-selling-points)
+* [ii. Other Features](https://github.com/Cloudhax23/John-The-Zombie-Hunter/wiki/Concept-Document/#22-other-features)
 
-[3. Platform Requirements](https://github.com/rsk8262/GroupGame/wiki/Concept-Document#3-platform-requirements)
+[3. Platform Requirements](https://github.com/Cloudhax23/John-The-Zombie-Hunter/wiki/Concept-Document#3-platform-requirements)
 
-[4. Game Objectives](https://github.com/rsk8262/GroupGame/wiki/Concept-Document#4-game-objectives)
+[4. Game Objectives](https://github.com/Cloudhax23/John-The-Zombie-Hunter/wiki/Concept-Document#4-game-objectives)
 
-[5. Game Synopsis](https://github.com/rsk8262/GroupGame/wiki/Concept-Document#5-game-synopsis)
+[5. Game Synopsis](https://github.com/Cloudhax23/John-The-Zombie-Hunter/wiki/Concept-Document#5-game-synopsis)
 
-* [i. Story Setting](https://github.com/rsk8262/GroupGame/wiki/Concept-Document/#51-story-setting)
-* [ii. Players Role](https://github.com/rsk8262/GroupGame/wiki/Concept-Document/#52-players-role)
+* [i. Story Setting](https://github.com/Cloudhax23/John-The-Zombie-Hunter/wiki/Concept-Document/#51-story-setting)
+* [ii. Players Role](https://github.com/Cloudhax23/John-The-Zombie-Hunter/wiki/Concept-Document/#52-players-role)
 
 # 1. Game Overview
 * Title: John the Zombie Hunter
