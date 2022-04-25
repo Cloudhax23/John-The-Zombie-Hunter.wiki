@@ -40,13 +40,13 @@ John the Zombie Hunter is a top-down action shooter game. John spawns in a dunge
 # 3. Platform Requirements
 * GTX 970+ or AMD 400 series
 * Modern i7 or similar AMD CPU
-* 30GB of space
+* 22MB of space
 # 4. Game Objectives
-* The objective of this game is simple. This is what makes it so fast-paced and hectic. Quickly shoot zombies while trying to stay alive. If you die... you can't escape...
-* After completing the first mission you must traverse another scene full of moving surprises...
+* The objective of this game is simple. This is what makes it so fast-paced and hectic. Quickly shoot zombies while trying to stay alive. Collect a treasure chest to try and escape. If you die... well... you are now a zombie.
+* After completing the first mission you must traverse another scene full of surprises such as badass guns and more zombies...
 # 5. Game Synopsis 
-John wakes up in a strange dungeon. He sees a gun next to him, and a zombie hurdling towards him. He grabs the gun and quickly shoots the zombie, killing it. Soon he finds himself surrounded by hundreds of other zombies. As he fights for his life he finds himself facing the boss and must kill it in order to escape.
+John wakes up in a strange dungeon. He sees a gun next to him, and a zombie hurdling towards him. He grabs the gun and quickly shoots the zombie, killing it. Soon he finds himself surrounded by hundreds of other zombies. As he fights for his life he finds himself facing the zombiesand must kill and collect treasure chests to escape!
 ## 5.1 Story Setting
-The game takes place in a dungeon. There are weapons such as guns and explosives which John can use to kill the zombies. The terrain is rugged with abandoned structures everywhere. This looks like a cave... only if zombies hadn't overran it.
+The game takes place in a dungeon. There are weapons such as guns that John can use to kill the zombies. The terrain is floating with a maze like structure. John must collect all the chests to win the game!
 ## 5.2 Players Role
-The player must quickly kill all the zombies with limited sight. They must defeat the boss and escape the zombies who are using John for food.
+The player must quickly kill all the zombies with limited sight. They must collect all the treasure chests before moving on and finishing the game. The game includes a randomized maze John must go through. 
